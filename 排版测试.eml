@@ -1,0 +1,32 @@
+Subject: Letterleaf | Local layout test
+From: Demo <demo@example.com>
+To: Reader <reader@example.com>
+Message-ID: <letterleaf-layout-001@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6789672651404452601=="
+
+--===============6789672651404452601==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your monthly statement is ready. Thank you for your continued support.
+
+--===============6789672651404452601==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<div style=3D"max-width:580px;margin:10px auto;border:1px solid #cddbd5;borde=
+r-radius:16px;overflow:hidden">
+<div style=3D"background:#114c46;padding:28px;color:white"><small>FIELD NOTES=
+</small><h1>Your monthly statement is ready.</h1></div>
+<div style=3D"padding:28px"><p>Thank you for your continued support. Please r=
+eview the details below.</p>
+<table width=3D"100%" cellpadding=3D"14" bgcolor=3D"#eef6f2"><tr><td>Subscrip=
+tion</td><td>Monthly</td></tr><tr><td>Total amount</td><td>$12.00</td></tr></=
+table>
+<p><a href=3D"https://example.com" style=3D"color:#006654">View your statemen=
+t</a></p></div></div>
+
+--===============6789672651404452601==--
