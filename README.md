@@ -8,7 +8,7 @@
 
 本机翻译 · 保留图文排版 · 随时切回原文
 
-[**下载 v2.0.0 安装包**](https://github.com/wdnmd6651/Letterleaf-Downloads/raw/refs/heads/main/Letterleaf-2.0.0-arm64.dmg)　·　[最新版](https://github.com/wdnmd6651/Letterleaf/releases/latest)　·　[更新日志](CHANGELOG.md)　·　[参与开发](CONTRIBUTING.md)
+[**下载 v2.0.0 安装包**](https://github.com/wdnmd6651/Letterleaf/releases/download/v2.0.0/Letterleaf-2.0.0-arm64.dmg)　·　[最新版](https://github.com/wdnmd6651/Letterleaf/releases/latest)　·　[更新日志](CHANGELOG.md)　·　[参与开发](CONTRIBUTING.md)
 
 Apple 芯片　｜　macOS 27.3+　｜　Swift + MailKit　｜　[GPL-3.0-only](LICENSE)
 
